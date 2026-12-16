@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+data/
+*.csv
+*.zip
+.venv/
+.DS_Store

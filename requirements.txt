@@ -1,0 +1,4 @@
+numpy>=1.24
+
+# Optional: required only when passing --save-figures
+# matplotlib>=3.7
